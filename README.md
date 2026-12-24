@@ -241,3 +241,12 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 2. Add/edit entries in `README.md` (follow existing format).
 
 3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Internal-Social-Collaboration&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Internal-Social-Collaboration_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Internal-Social-Collaboration_growth.svg">
+  </picture>
+</a>
